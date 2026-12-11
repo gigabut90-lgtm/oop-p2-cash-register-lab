@@ -8,7 +8,7 @@ class CashRegister:
     self.previous_transactions = []
   @property
   def discount(self):
-    return self.discount
+    return self._discount
   @discount.setter
   def discount(self, value):
         if isinstance(value, int) and 0 <= value <= 100:
